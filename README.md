@@ -49,6 +49,37 @@ Theology · Philosophy, Yonsei University
 
 <br />
 
+## Study
+
+<table>
+  <thead>
+    <tr>
+      <th width="160">스터디명</th>
+      <th width="270">스터디 소개</th>
+      <th width="230">결과물</th>
+      <th width="170">역할</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top"><a href="https://github.com/JHPark-kor/causal-inference-study"><strong>데이터 분석과 인과 추론</strong></a></td>
+      <td valign="top">인과추론의 기초부터 인과트리·인과포레스트까지<br />논문과 사례를 통한 분석 기법 학습</td>
+      <td align="center" valign="top"><a href="https://github.com/JHPark-kor/causal-inference-study"><img src="https://raw.githubusercontent.com/JHPark-kor/causal-inference-study/main/assets/banners/06-causal-workshop.png" width="230" alt="인과 그래프를 완성하는 연구자들" /></a><br />
+        <a href="https://github.com/JHPark-kor/causal-inference-study#curriculum">커리큘럼 보기</a></td>
+      <td valign="top"><strong>개인 학습</strong><br />커리큘럼 구성 · 학습 기록</td>
+    </tr>
+    <tr>
+      <td valign="top"><a href="https://github.com/JHPark-kor/ai-study"><strong>AI/ML 스터디</strong></a></td>
+      <td valign="top">알고리즘 원리 학습 · 논문 및 사례 리뷰 · 데이터 분석 미니 프로젝트</td>
+      <td align="center" valign="top"><a href="https://github.com/JHPark-kor/ai-study/blob/main/assets/readme/examples/analysis-eda.png"><img src="https://raw.githubusercontent.com/JHPark-kor/ai-study/main/assets/readme/examples/analysis-eda.png" width="230" alt="AI/ML 스터디의 SVM 미니 프로젝트 코드" /></a><br />
+        <a href="https://github.com/JHPark-kor/ai-study#스터디-기록">스터디 기록 보기</a></td>
+      <td valign="top"><strong>3인 스터디</strong><br />논문 리뷰 · 분석 실습</td>
+    </tr>
+  </tbody>
+</table>
+
+<br />
+
 ## Tech
 
 <table>
@@ -88,10 +119,6 @@ Theology · Philosophy, Yonsei University
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><a href="https://github.com/JHPark-kor/ai-study">AI/ML 스터디</a></td>
-      <td>알고리즘 원리 학습 · 논문 및 사례 리뷰 · 데이터 분석 미니 프로젝트</td>
-    </tr>
     <tr>
       <td>하이테커 × ORACLE<br />데이터 분석 프로젝트</td>
       <td>문화누리카드 사업의 문제점 발굴 · 기초예술 소비 저조 원인 데이터 분석</td>
