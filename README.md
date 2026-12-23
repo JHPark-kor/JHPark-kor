@@ -30,10 +30,10 @@ Theology · Philosophy, Yonsei University
 <table>
   <thead>
     <tr>
-      <th align="center" valign="middle" width="232">프로젝트명</th>
-      <th align="center" valign="middle" width="326">프로젝트 소개</th>
+      <th align="center" valign="middle" width="211">프로젝트명</th>
+      <th align="center" valign="middle" width="297">프로젝트 소개</th>
       <th align="center" valign="middle" width="148">결과물</th>
-      <th align="center" valign="middle" width="138">더보기</th>
+      <th align="center" valign="middle" width="188">더보기</th>
     </tr>
   </thead>
   <tbody>
@@ -43,7 +43,7 @@ Theology · Philosophy, Yonsei University
         <sub>로컬 AI Agent의 데이터를 수집부터 분석까지</sub></td>
       <td align="center" valign="middle"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/"><img src="assets/projects/codex-usage-dashboard.png" width="76" height="76" alt="Codex Usage Dashboard" /></a></td>
       <td align="center" valign="middle"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/">Live Demo</a><br />
-        <a href="https://github.com/JHPark-kor/Codex-Usage-Analysis/blob/main/project/README.md">프로젝트 상세</a></td>
+        <a href="https://github.com/JHPark-kor/Codex-Usage-Analysis/blob/main/project/README.md">설계부터 운영까지의 과정</a></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><a href="https://github.com/JHPark-kor/Culture-Gap-Analysis"><strong>문화예술 이용·접근성 분석</strong></a></td>
