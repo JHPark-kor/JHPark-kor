@@ -33,23 +33,22 @@ Theology · Philosophy, Yonsei University
       <th width="160">프로젝트명</th>
       <th width="270">프로젝트 소개</th>
       <th width="230">결과물</th>
-      <th width="170">역할</th>
+      <th width="170">더보기</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><a href="https://github.com/JHPark-kor/Culture-Gap-Analysis"><strong>문화예술 이용·접근성 분석</strong></a></td>
-      <td valign="top">기초문화예술 관람의향 관련 요인 분석<br />서울시 고령층의 문화 접근 취약권역 분석</td>
-      <td align="center" valign="top"><a href="assets/projects/culture-accessibility.png"><img src="assets/projects/culture-accessibility.png" width="230" alt="서울시 고령층 문화 이용 취약권역 대시보드 실제 화면" /></a><br />
-        <a href="https://jhpark-kor.github.io/CULTURE_GAP/">대시보드 보기</a></td>
-      <td valign="top"><strong>팀장 · 분석 기획</strong><br />문제 정의 · 원인 분석<br />프로젝트 총괄</td>
+      <td valign="top"><a href="https://github.com/JHPark-kor/Codex-Usage-Analysis#readme"><strong>Codex Usage Analysis</strong></a></td>
+      <td valign="top">내 Agent AI의 데이터를 직접 다룰 수 있을까?</td>
+      <td align="center" valign="top"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/"><img src="assets/projects/codex-usage-dashboard.png" width="76" height="76" alt="Codex Usage Dashboard" /></a></td>
+      <td valign="top"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/">Live Demo</a><br />
+        <a href="https://github.com/JHPark-kor/Codex-Usage-Analysis/blob/main/project/README.md">프로젝트 상세</a></td>
     </tr>
     <tr>
-      <td valign="top"><a href="https://github.com/JHPark-kor/Codex-Usage-Analysis#readme"><strong>Codex Usage Analysis</strong></a></td>
-      <td valign="top">Codex 작업 기록의 수집량과 데이터 품질을 확인하고, 수집 지연과 장애 원인을 추적하는 대시보드</td>
-      <td align="center" valign="top"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/"><img src="assets/projects/codex-usage-dashboard.png" width="76" height="76" alt="Codex Usage Dashboard" /></a><br />
-        <a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/">Live Demo</a> · <a href="https://github.com/JHPark-kor/Codex-Usage-Analysis/blob/main/project/README.md">프로젝트 상세</a></td>
-      <td valign="top"><strong>개인 프로젝트</strong><br />KPI 정의 · 데이터 마트 설계<br />대시보드 구현 · 검증</td>
+      <td valign="top"><a href="https://github.com/JHPark-kor/Culture-Gap-Analysis"><strong>문화예술 이용·접근성 분석</strong></a></td>
+      <td valign="top">기초문화예술 관람의향 관련 요인 분석<br />서울시 고령층의 문화 접근 취약권역 분석</td>
+      <td align="center" valign="top"><a href="assets/projects/culture-accessibility.png"><img src="assets/projects/culture-accessibility.png" width="230" alt="서울시 고령층 문화 이용 취약권역 대시보드 실제 화면" /></a></td>
+      <td valign="top"><a href="https://jhpark-kor.github.io/CULTURE_GAP/">대시보드 보기</a></td>
     </tr>
   </tbody>
 </table>
