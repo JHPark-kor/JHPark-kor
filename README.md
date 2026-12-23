@@ -30,24 +30,24 @@ Theology · Philosophy, Yonsei University
 <table>
   <thead>
     <tr>
-      <th width="232">프로젝트명</th>
-      <th width="326">프로젝트 소개</th>
-      <th width="148">결과물</th>
-      <th width="138">더보기</th>
+      <th align="center" valign="middle" width="232">프로젝트명</th>
+      <th align="center" valign="middle" width="326">프로젝트 소개</th>
+      <th align="center" valign="middle" width="148">결과물</th>
+      <th align="center" valign="middle" width="138">더보기</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="middle"><a href="https://github.com/JHPark-kor/Codex-Usage-Analysis#readme"><strong>Codex Usage Analysis</strong></a></td>
-      <td valign="middle"><strong>나만을 위한 AI agent 데이터 분석 플랫폼</strong><br />
+      <td align="center" valign="middle"><a href="https://github.com/JHPark-kor/Codex-Usage-Analysis#readme"><strong>Codex Usage Analysis</strong></a></td>
+      <td align="center" valign="middle"><strong>나만을 위한 AI agent 데이터 분석 플랫폼</strong><br />
         <sub>로컬 AI Agent의 데이터를 수집부터 분석까지</sub></td>
       <td align="center" valign="middle"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/"><img src="assets/projects/codex-usage-dashboard.png" width="76" height="76" alt="Codex Usage Dashboard" /></a></td>
       <td align="center" valign="middle"><a href="https://codex-usage-dashboard-demo.adored-berry-5172.chatgpt.site/">Live Demo</a><br />
         <a href="https://github.com/JHPark-kor/Codex-Usage-Analysis/blob/main/project/README.md">프로젝트 상세</a></td>
     </tr>
     <tr>
-      <td valign="middle"><a href="https://github.com/JHPark-kor/Culture-Gap-Analysis"><strong>문화예술 이용·접근성 분석</strong></a></td>
-      <td valign="middle">기초문화예술 관람의향 관련 요인 분석<br />서울시 고령층의 문화 접근 취약권역 분석</td>
+      <td align="center" valign="middle"><a href="https://github.com/JHPark-kor/Culture-Gap-Analysis"><strong>문화예술 이용·접근성 분석</strong></a></td>
+      <td align="center" valign="middle">기초문화예술 관람의향 관련 요인 분석<br />서울시 고령층의 문화 접근 취약권역 분석</td>
       <td align="center" valign="middle"><a href="assets/projects/culture-accessibility.png"><img src="assets/projects/culture-accessibility.png" width="120" alt="서울시 고령층 문화 이용 취약권역 대시보드 실제 화면" /></a></td>
       <td align="center" valign="middle"><a href="https://jhpark-kor.github.io/CULTURE_GAP/">대시보드 보기</a></td>
     </tr>
